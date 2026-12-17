@@ -196,3 +196,6 @@ idea {
 }
 
 // The automated tests live with the mod but do not ship in the jar.
+
+// The automated tests live with the mod but do not ship in the jar.
+tasks.named('jar') { exclude 'dev/lumaria/handson/aero/test/**', 'data/handson_aero/structure/**' }

@@ -7,8 +7,9 @@
 > - **Needs:** [Hands On](https://github.com/vr-bleh/handson) 0.21+, Sable 2.0+ and Create Simulated 1.3+ (both come
 >   with Create Aeronautics), NeoForge 1.21.1. Visor is Hands On's, not this add-on's.
 > - **Contains:** only this add-on's own code. No code, jars or art from Sable, Simulated or Aeronautics.
-> - **Testing:** loads with the whole 59-mod pack in a test game and hooks Simulated's handle code. Not yet tried by a
->   person in VR on a ship, on a server, or with two players.
+> - **Testing:** automated tests build a real Sable ship and check that it is found, followed as it falls, and held;
+>   it also loads with the whole 59-mod pack and hooks Simulated's handle code. Not yet tried by a person in VR on
+>   a ship, on a server, or with two players.
 > - **License:** PolyForm Noncommercial 1.0.0 (see `LICENSE`)
 > - **Modified:** December 2026
 
@@ -38,6 +39,9 @@ builds them) so your hands can hold them.
 [PolyForm Noncommercial 1.0.0](LICENSE): free to use, change and share for non-commercial purposes; no selling or
 paid use. Keep the `Required Notice:` line at the top of `LICENSE` with any copy, and please credit
 "Hands On: Aeronautics by FEARmedusa55, etho111 / vr-bleh".
+
+## Tests
+`gradlew runGameTestServer` runs them. It needs Create, Sable, the Aeronautics bundle and Hands On in `run/mods/` first.
 
 ## Build
 Java 21. Put these in `libs/` (not included): the Hands On jar (`handson-0.21.0.jar` or newer), Visor 0.6.1, Sable 2.0.6
